@@ -1,0 +1,38 @@
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+**/application.yaml
+**/application-local.yaml
+**/application-dev.yaml
+
+# Java / Maven
+**/target/
+*.class
+*.log
+
+# Flutter / Dart
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/coverage/
+
+# Android local configuration and signing material
+**/local.properties
+**/key.properties
+*.jks
+*.keystore
